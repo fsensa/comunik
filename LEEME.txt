@@ -1,0 +1,13 @@
+COMUNI-K  |  Sitio web local
+Descomprime todo el ZIP y abre index.html con Firefox, Chrome, Safari o Edge.
+Conserva la estructura de carpetas. Para mover el sitio copia toda la carpeta Comuni-K.
+
+El comparador y el cotizador funcionan sin conexión. Completa el formulario, pulsa Generar mi PDF y después Descargar PDF. Los datos del formulario se procesan en el navegador. El PDF guardado contiene los datos que capturaste.
+
+El enlace de contacto prepara un mensaje en tu aplicación de correo. Para enviarlo, adjunta el PDF y envía el mensaje con conexión a Internet. El sitio externo de SENSANET también requiere Internet.
+
+La versión local no cobra con Stripe, no envía correos automáticamente ni conecta con el CRM. No modifica la publicación en línea.
+
+Para Desarrollo
+La carpeta fuentes contiene el código de la versión con servidor y el exportador local. No es necesario ejecutarlo para utilizar el sitio. Con Node.js 22 o posterior, desde fuentes, ejecuta node build.mjs y luego node test.mjs para comprobar la versión de servidor. La vista de desarrollo se inicia con node dev.mjs y se consulta en http://localhost:5173. Usa la vista de desarrollo solo en un entorno de confianza. El servidor de desarrollo no carga credenciales.
+Para volver a crear las páginas locales desde las plantillas ejecuta node exportar.mjs desde fuentes. Esto sobrescribe las páginas locales. Los cambios locales no se sincronizan con el sitio alojado.
